@@ -30,6 +30,8 @@ from .recognize import ArcFaceEmbedderONNX, FaceDBMatcher, HaarFaceMesh5pt, load
 from .tracker import LockedFaceTracker
 
 
+import utils.transport
+import utils.session
 def draw_label(frame, text, color):
     k = text_scale(frame)
     cv2.putText(frame, text, (int(12 * k), int(52 * k)), cv2.FONT_HERSHEY_SIMPLEX, 0.7 * k, (0, 0, 0), round(4 * k), cv2.LINE_AA)
